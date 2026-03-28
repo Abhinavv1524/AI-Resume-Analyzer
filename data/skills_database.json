@@ -1,0 +1,27 @@
+{
+  "programming_languages": [
+    "Python", "Java", "JavaScript", "TypeScript", "C++", "C#", "Ruby", "Go",
+    "Rust", "Kotlin", "Swift", "PHP", "Scala", "Perl", "R", "MATLAB"
+  ],
+  "frameworks": [
+    "React", "Angular", "Vue.js", "Django", "Flask", "Spring Boot", "Node.js",
+    "Express", "Rails", "Laravel", "ASP.NET", "Next.js", "Nuxt.js"
+  ],
+  "databases": [
+    "SQL", "MySQL", "PostgreSQL", "MongoDB", "Redis", "Elasticsearch", "Cassandra",
+    "DynamoDB", "Firebase", "SQLite", "Oracle", "MariaDB", "Neo4j"
+  ],
+  "cloud_platforms": [
+    "AWS", "Azure", "Google Cloud Platform", "Docker", "Kubernetes", "Terraform",
+    "Ansible", "Jenkins", "GitLab CI/CD", "GitHub Actions"
+  ],
+  "ai_ml": [
+    "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "Keras",
+    "Scikit-learn", "Pandas", "NumPy", "OpenCV", "NLP", "Computer Vision",
+    "Natural Language Processing", "Neural Networks", "Reinforcement Learning"
+  ],
+  "soft_skills": [
+    "Leadership", "Communication", "Problem Solving", "Team Management",
+    "Project Management", "Critical Thinking", "Adaptability"
+  ]
+}

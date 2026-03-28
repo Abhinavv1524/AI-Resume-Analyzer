@@ -1,0 +1,45 @@
+# Backend
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+db.sqlite3
+media/
+staticfiles/
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/build/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML Models
+*.h5
+*.pkl
+*.pt
+models/
+
+# Logs
+*.log
+logs/
+
+venv/
